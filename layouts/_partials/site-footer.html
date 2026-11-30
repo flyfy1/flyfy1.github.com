@@ -1,0 +1,14 @@
+<footer class="site-footer" role="contentinfo">
+  <div class="site-footer__inner">
+    <div class="site-footer__meta">
+      <a href="{{ .Site.Home.RelPermalink }}">&copy; {{ now.Format "2006" }} {{ .Site.Title }}</a>
+      <span class="sep" aria-hidden="true">/</span>
+      <span>{{ i18n "builtWith" }}</span>
+      {{- with .Site.Home.OutputFormats.Get "RSS" }}
+      <span class="sep" aria-hidden="true">/</span>
+      <a href="{{ .RelPermalink }}">RSS</a>
+      {{- end }}
+    </div>
+    {{ partial "social-links.html" . }}
+  </div>
+</footer>

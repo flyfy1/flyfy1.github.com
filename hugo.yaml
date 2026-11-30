@@ -13,6 +13,8 @@ permalinks:
 
 # it's default to `en` anyway
 defaultContentLanguage: en
+# count CJK characters correctly for word count / reading time / summaries
+hasCJKLanguage: true
 languages:
   en:
     label: "English"

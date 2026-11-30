@@ -1,0 +1,19 @@
+{{ define "main" }}
+  <section class="container index-section">
+    <header class="page-head">
+      <p class="eyebrow">{{ .RelPermalink }}</p>
+      <h1 class="page-head__title">{{ .Title }}</h1>
+      {{- with .Content }}<div class="prose page-head__intro">{{ . }}</div>{{ end }}
+    </header>
+    <div class="section-head">
+      <span class="section-head__rule" aria-hidden="true"></span>
+      <span class="section-head__count">{{ len .RegularPagesRecursive }}</span>
+    </div>
+    <div class="post-list">
+      {{- range .Paginator.Pages }}
+        {{ partial "post-row.html" . }}
+      {{- end }}
+    </div>
+    {{ partial "pagination.html" . }}
+  </section>
+{{ end }}

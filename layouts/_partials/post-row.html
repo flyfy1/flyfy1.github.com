@@ -1,0 +1,14 @@
+{{- /* One row in a post index: mono date column + title, summary, meta. */ -}}
+<article class="post-row">
+  <time class="post-row__date" datetime="{{ .Date.Format "2006-01-02T15:04:05Z07:00" }}">{{ .Date | time.Format (default "2006-01-02" site.Params.date_format) }}</time>
+  <div class="post-row__body">
+    <h3 class="post-row__title"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+    {{- with .Summary | replaceRE `(?s)<figcaption.*?</figcaption>` "" | plainify | htmlUnescape | strings.TrimSpace }}
+    <p class="post-row__summary">{{ . }}</p>
+    {{- end }}
+    <div class="post-row__meta">
+      {{- with .CurrentSection }}{{ if not .IsHome }}<span class="tag">{{ .Title }}</span>{{ end }}{{ end -}}
+      <span>{{ i18n "minRead" .ReadingTime }}</span>
+    </div>
+  </div>
+</article>

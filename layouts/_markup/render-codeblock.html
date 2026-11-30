@@ -1,0 +1,9 @@
+{{- /* Code block with a header bar (language label + copy button). */ -}}
+{{- $lang := .Type | default "" -}}
+<figure class="codeblock">
+  <figcaption class="codeblock__bar">
+    <span class="codeblock__lang">{{ $lang | default "code" }}</span>
+    <button class="codeblock__copy" type="button" data-label="{{ i18n "copyCode" }}" data-done="{{ i18n "copiedCode" }}">{{ i18n "copyCode" }}</button>
+  </figcaption>
+  {{- transform.Highlight .Inner $lang .Options -}}
+</figure>

@@ -1,7 +1,9 @@
-{{ define "main"}}
-<main id="main">
-    <div>
-        <h1 id="title"><a href="{{ "/" | relURL }}">Go Home</a></h1>
-    </div>
-</main>
+{{ define "main" }}
+  <section class="container not-found">
+    <p class="eyebrow">HTTP 404</p>
+    <h1 class="not-found__code">404</h1>
+    <p class="not-found__title">{{ i18n "notFoundTitle" }}</p>
+    <p class="not-found__body">{{ i18n "notFoundBody" }}</p>
+    <a class="more-link" href="{{ "/" | relLangURL }}"><span aria-hidden="true">←</span> {{ i18n "goHome" }}</a>
+  </section>
 {{ end }}

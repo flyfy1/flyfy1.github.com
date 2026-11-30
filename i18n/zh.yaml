@@ -1,0 +1,30 @@
+heroEyebrow:
+  other: "工程 · AI · 笔记"
+heroTagline:
+  other: "关于软件工程、AI 系统与造物手艺的长文笔记 —— 写下来是为了想清楚，留下来是为了记得住。"
+latestWriting:
+  other: "最近文章"
+allPosts:
+  other: "全部文章"
+minRead:
+  other: "约 {{ .Count }} 分钟"
+wordsLabel:
+  other: "{{ .Count }} 字"
+onThisPage:
+  other: "本文目录"
+relatedReading:
+  other: "相关阅读"
+copyCode:
+  other: "复制"
+copiedCode:
+  other: "已复制"
+notFoundTitle:
+  other: "页面不存在"
+notFoundBody:
+  other: "你要找的页面已经搬走，或者从未存在过。"
+goHome:
+  other: "回到首页"
+builtWith:
+  other: "由 Hugo 构建"
+toggleTheme:
+  other: "切换配色"

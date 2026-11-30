@@ -3,3 +3,35 @@ en:
 
 zh:
   other: 中文
+
+# ── UI strings used by the custom layouts ──
+heroEyebrow:
+  other: "engineering · AI · notes"
+heroTagline:
+  other: "Long-form notes on software engineering, AI systems, and the craft of building things — written to think clearly, kept to remember."
+latestWriting:
+  other: "Latest writing"
+allPosts:
+  other: "All posts"
+minRead:
+  other: "{{ .Count }} min read"
+wordsLabel:
+  other: "{{ .Count }} words"
+onThisPage:
+  other: "On this page"
+relatedReading:
+  other: "Related"
+copyCode:
+  other: "Copy"
+copiedCode:
+  other: "Copied"
+notFoundTitle:
+  other: "Page not found"
+notFoundBody:
+  other: "The page you are looking for has moved, or never existed."
+goHome:
+  other: "Back to home"
+builtWith:
+  other: "Built with Hugo"
+toggleTheme:
+  other: "Toggle color theme"
